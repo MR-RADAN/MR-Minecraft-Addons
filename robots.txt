@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mr-radan.github.io/MR-Minecraft-Addons/sitemap.xml
