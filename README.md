@@ -6,21 +6,21 @@ Browse the projects below, read each add-on's documentation, and download the la
 
 ## Add-ons
 
-### [Grid Miner](https://github.com/MR-RADAN/Grid-Miner)
+### [Grid Miner](https://mr-radan.github.io/MR-Minecraft-Addons/grid-miner/)
 Mine a configurable rectangular area layer by layer instead of breaking blocks one at a time.
 
 - Configure mining width and height from 2–16 blocks and depth from 1–16 layers.
 - Commands: `/mr:gmon`, `/mr:gmoff`, `/mr:gm`.
 - [Download Grid Miner 2.2.0 (.mcpack)](https://github.com/MR-RADAN/Grid-Miner/releases/download/v2.2.0/MR_Grid_Miner_2_2_0.mcpack) · [Documentation and releases](https://github.com/MR-RADAN/Grid-Miner)
 
-### [Area Filler](https://github.com/MR-RADAN/MR-Area-Filler)
+### [Area Filler](https://mr-radan.github.io/MR-Minecraft-Addons/area-filler/)
 Fill a selected 3D region with blocks or supported replaceable contents, with a preview before applying the operation.
 
 - Select two corners and preview the target region.
 - Supports block filling and selected contents such as air, water, lava, snow, plants, and fire.
 - [Download Area Filler 2.3.0 (.mcaddon)](https://github.com/MR-RADAN/MR-Area-Filler/releases/download/v2.3.0/MR_AreaFiller_2_3_0.mcaddon) · [Documentation and releases](https://github.com/MR-RADAN/MR-Area-Filler)
 
-### [Grow](https://github.com/MR-RADAN/MR-Grow)
+### [Grow](https://mr-radan.github.io/MR-Minecraft-Addons/grow/)
 Speed up supported crop and plant growth, with optional harvesting and item collection.
 
 - Activate growth while sneaking; supports a range of crops and plants.
@@ -28,14 +28,14 @@ Speed up supported crop and plant growth, with optional harvesting and item coll
 - Commands: `/mr:g`, `/mr:m`.
 - [Download Grow 1.9.0 (.mcpack)](https://github.com/MR-RADAN/MR-Grow/releases/download/v1.9.0/MR_Grow_1_9_0.mcpack) · [Documentation and releases](https://github.com/MR-RADAN/MR-Grow)
 
-### [Spawner](https://github.com/MR-RADAN/MR-Spawner)
+### [Spawner](https://mr-radan.github.io/MR-Minecraft-Addons/spawner/)
 A survival-focused spawner recovery add-on that attempts to preserve a spawner's mob data when it is broken and placed again.
 
 - In Survival, breaking a spawner stores it as a world structure and drops a spawner item.
 - When the item is placed, the saved structure is restored when available.
 - [Download Spawner 1.0.0 (.mcpack)](https://github.com/MR-RADAN/MR-Spawner/releases/download/v1.0.0/MR_Spawner_1_0_0.mcpack) · [Documentation and releases](https://github.com/MR-RADAN/MR-Spawner)
 
-### [Woodcutter](https://github.com/MR-RADAN/MR-Woodcutter)
+### [Woodcutter](https://mr-radan.github.io/MR-Minecraft-Addons/woodcutter/)
 Fell connected trees by breaking a log with an axe.
 
 - Supports common Overworld and Nether tree types.
